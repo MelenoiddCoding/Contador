@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cuenta regresiva | 6 de abril</title>
+    <meta
+      name="description"
+      content="Contador estético hacia el 6 de abril en horario UTC-7 (Pacífico de México)."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Orbitron:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="hero">
+      <div class="glow glow-a"></div>
+      <div class="glow glow-b"></div>
+
+      <section class="countdown-card" aria-live="polite">
+        <p class="kicker">LAUNCH WINDOW // UTC-7</p>
+        <h1>Un mes cumplido sin fumar</h1>
+
+        <div class="countdown" role="timer" aria-label="Cuenta regresiva al 6 de abril">
+          <article class="time-box">
+            <span id="days" class="value">00</span>
+            <span class="label">Días</span>
+          </article>
+          <article class="time-box">
+            <span id="hours" class="value">00</span>
+            <span class="label">Horas</span>
+          </article>
+          <article class="time-box">
+            <span id="minutes" class="value">00</span>
+            <span class="label">Minutos</span>
+          </article>
+          <article class="time-box">
+            <span id="seconds" class="value">00</span>
+            <span class="label">Segundos</span>
+          </article>
+        </div>
+
+        <p id="target-info" class="target-info"></p>
+        <p class="signature">ANGEL AYAYA</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
