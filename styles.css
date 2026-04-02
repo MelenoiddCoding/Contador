@@ -1,0 +1,146 @@
+:root {
+  --bg: #06080f;
+  --bg2: #0d1325;
+  --neon: #60efff;
+  --neon-soft: rgba(96, 239, 255, 0.35);
+  --accent: #8b5cf6;
+  --text: #ecf3ff;
+  --muted: #98a8cc;
+  --card: rgba(11, 16, 32, 0.68);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(1000px 600px at 20% 10%, rgba(139, 92, 246, 0.25), transparent 70%),
+    radial-gradient(1200px 700px at 80% 100%, rgba(96, 239, 255, 0.2), transparent 65%),
+    linear-gradient(160deg, var(--bg) 0%, var(--bg2) 100%);
+  overflow: hidden;
+}
+
+.hero {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  position: relative;
+  isolation: isolate;
+}
+
+.glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.6;
+  z-index: -1;
+}
+
+.glow-a {
+  width: 220px;
+  height: 220px;
+  background: var(--neon-soft);
+  top: 8%;
+  left: 8%;
+}
+
+.glow-b {
+  width: 260px;
+  height: 260px;
+  background: rgba(139, 92, 246, 0.35);
+  bottom: 8%;
+  right: 12%;
+}
+
+.countdown-card {
+  width: min(980px, 100%);
+  border: 1px solid rgba(156, 174, 228, 0.22);
+  border-radius: 24px;
+  padding: clamp(1.5rem, 3vw, 3rem);
+  background: var(--card);
+  backdrop-filter: blur(10px);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.05) inset,
+    0 20px 70px rgba(0, 0, 0, 0.45);
+}
+
+.kicker {
+  margin: 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  color: var(--neon);
+  opacity: 0.9;
+}
+
+h1 {
+  font-family: 'Orbitron', sans-serif;
+  margin: 0.8rem 0 2rem;
+  font-size: clamp(1.6rem, 4vw, 2.8rem);
+  text-transform: uppercase;
+  line-height: 1.15;
+  text-shadow: 0 0 18px rgba(96, 239, 255, 0.35);
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.time-box {
+  border-radius: 16px;
+  padding: 1rem 0.7rem;
+  border: 1px solid rgba(152, 168, 204, 0.28);
+  background: linear-gradient(165deg, rgba(11, 21, 44, 0.9), rgba(8, 14, 30, 0.66));
+  text-align: center;
+}
+
+.value {
+  display: block;
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(2rem, 6vw, 4rem);
+  font-weight: 800;
+  line-height: 1;
+  color: #dff9ff;
+  text-shadow: 0 0 14px rgba(96, 239, 255, 0.38);
+}
+
+.label {
+  display: block;
+  margin-top: 0.4rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  font-size: 0.74rem;
+}
+
+.target-info {
+  margin: 1.1rem 0 0;
+  color: #b8c6e6;
+  font-size: 0.9rem;
+}
+
+.signature {
+  margin: 1.5rem 0 0;
+  text-align: center;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: var(--text);
+}
+
+@media (max-width: 760px) {
+  .countdown {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body {
+    overflow: auto;
+  }
+}
